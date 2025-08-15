@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Chelsea FC</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #ffffff, #034694);
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #034694;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #012b5d;
+        }
+
+        .active {
+            background-color: #ffa500;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #ffffff;
+        }
+
+        h2 {
+            color: #034694;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 28px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            font-size: 1.1rem;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th {
+            background-color: #034694;
+            color: white;
+            padding: 12px 20px;
+            text-align: center;
+        }
+
+        td {
+            border: 1px solid #ccc;
+            padding: 10px 15px;
+            text-align: center;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .footer {
+            background-color: #034694;
+            color: #FFF;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chelsea FC</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="entradas.html">Información Entradas</a></li>
+                <li><a href="audiovisuales.html">Audiovisuales</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h2>Información sobre las entradas</h2>
+    <hr>
+
+    <div class="container">
+        <table>
+            <colgroup>
+                <col style="background-color: rgb(207, 207, 207);">
+                <col>
+                <col>
+                <col>
+                <col>
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Premier League</th>
+                    <th>UEFA Champions League</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Entrada general</td>
+                    <td>£50 – £120</td>
+                    <td>£130 – £300</td>
+                </tr>
+                <tr>
+                    <td>Entrada vs rivales top</td>
+                    <td>£250 – £650+</td>
+                    <td>£300 – £450+</td>
+                </tr>
+                <tr>
+                    <td>Hospitality / VIP</td>
+                    <td>£2,000 – £12,500</td>
+                    <td>£2,500 – £13,000</td>
+                </tr>
+                <tr>
+                    <td>Tour del estadio</td>
+                    <td colspan="2">£28 (precio fijo, sin partido)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer class="footer">
+        <p>Derechos reservados &copy; 2025</p>
+    </footer>
+
+</body>
+
+</html>
